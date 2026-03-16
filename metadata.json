@@ -1,0 +1,5 @@
+{
+  "name": "EcoPulse",
+  "description": "A sustainability platform connecting citizens and municipal corporations to reduce carbon footprints through gamification and data-driven environmental management.",
+  "requestFramePermissions": ["geolocation"]
+}
